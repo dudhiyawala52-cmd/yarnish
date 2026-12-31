@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yarnish | Handmade crochet from Alirajpur</title>
+<meta name="description" content="Crochet flowers, bouquets, bags, purses, pouches, sweaters and lace, handmade at home in Alirajpur. Pick a design and ask about it on WhatsApp.">
+<!-- WhatsApp पर लिंक भेजने पर दिखने वाला कार्ड। डोमेन बदले तो SITE बदलकर make_share.py चलाएँ -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yarnish">
+<meta property="og:title" content="Yarnish | Handmade crochet from Alirajpur">
+<meta property="og:description" content="Flowers, bouquets, bags, purses, sweaters and lace. Pick a design and ask on WhatsApp.">
+<meta property="og:url" content="https://dudhiyawala52-cmd.github.io/yarnish/">
+<meta property="og:image" content="https://dudhiyawala52-cmd.github.io/yarnish/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Yarnish logo in yellow crochet stitches">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#B3124F">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23B3124F'/><path d='M5 12q11-6 22 4M4 18q12-6 21 5M12 3q9 8 8 27' fill='none' stroke='%23FFC93C' stroke-width='2.5'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --rani:#B3124F; --marigold:#FFC93C; --plum:#3D1235; --leaf:#0B5D43; --white:#fff;
+  --pad:clamp(18px,4.5vw,72px);
+  /* लेस की किनारी: आधे गोले, बीच में छेद */
+  --lace:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='30'%3E%3Cpath fill-rule='evenodd' d='M0 30V24A24 22 0 0 1 48 24V30ZM24 8a4 4 0 1 0 .01 0ZM11 16a3.5 3.5 0 1 0 .01 0ZM37 16a3.5 3.5 0 1 0 .01 0ZM24 20a3 3 0 1 0 .01 0Z'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;color:var(--plum);background:var(--rani);font:400 1.0625rem/1.6 "Anek Devanagari","Nirmala UI",sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+h1,h2{margin:0;font-weight:800;font-stretch:115%;line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(2rem,4.6vw,3.5rem)}
+p{margin:0;text-wrap:pretty}
+
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:clamp(12px,3vw,36px);padding:8px var(--pad);background:var(--rani);color:var(--white)}
+header :focus-visible,.hero :focus-visible{outline-color:var(--marigold)}
+.name{font-size:1.5rem;font-weight:800;font-stretch:115%;text-decoration:none;color:var(--marigold)}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{padding:10px;white-space:nowrap;text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:11px 22px 6px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}
+.wa{background:var(--leaf);color:var(--white)}
+.wa:hover{background:#084732}
+.lang{border:2px solid currentColor;background:none;color:inherit;font:inherit;font-weight:700;padding-inline:16px;cursor:pointer}
+@media (hover:hover){.lang:hover{background:var(--white);color:var(--rani)}}
+.light{background:var(--marigold);color:var(--plum)}
+.light:hover{background:#ffd866}
+.icon{width:1.25em;height:1.25em;flex:none;fill:currentColor;translate:0 -2px}
+
+.hero{display:grid;grid-template-columns:1.15fr 1fr;min-height:min(780px,calc(100svh - 64px));color:var(--white)}
+.hero-text{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:22px;padding:28px var(--pad) 72px}
+.word{width:100%;max-width:760px;height:auto;margin-left:-8px;overflow:visible}
+.word path{fill:none;stroke:var(--marigold);stroke-width:24;stroke-linecap:round;stroke-linejoin:round}
+.word.stitched path{stroke:#7d0a36;stroke-width:20}
+.word line{stroke:var(--marigold);stroke-width:8.5;stroke-linecap:round}
+.word line:nth-of-type(even){stroke:#ffdb7a}
+@media (prefers-reduced-motion:no-preference){
+  .word line{animation:stitch .12s both;animation-delay:calc(var(--i)*7ms)}
+  @keyframes stitch{from{opacity:0}}
+}
+.hero h1{font-size:clamp(1.75rem,3.3vw,2.75rem);max-width:17em}
+.hero p{font-size:1.1875rem;max-width:34em}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.hero-img{min-height:0;position:relative}
+.hero-img img{position:absolute;inset:0}
+
+/* हर कैटेगरी कंबल की एक पट्टी है */
+.stripe{position:relative;background:var(--c);padding:clamp(48px,6vw,84px) var(--pad) clamp(76px,8vw,112px)}
+.stripe::before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:30px;background:var(--c);-webkit-mask:var(--lace) center/48px 30px repeat-x;mask:var(--lace) center/48px 30px repeat-x}
+.stripe>h2+p{margin:8px 0 28px;font-size:1.125rem;max-width:38em}
+.dark{color:var(--white)}
+.dark :focus-visible{outline-color:var(--marigold)}
+
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 20px;margin:0;padding:0;list-style:none}
+.item{display:flex;flex-direction:column;height:100%;text-decoration:none;border-radius:6px}
+.pic{flex:1;min-height:0;aspect-ratio:1;overflow:hidden;border-radius:6px;background:#0001}
+.four .pic{aspect-ratio:4/5}
+.five li:first-child{grid-area:span 2/span 2}
+.five.flip li:first-child{grid-column:3/span 2;grid-row:1/span 2}
+.five li:first-child .pic{aspect-ratio:auto}
+.pic img{transition:transform .35s ease-out}
+.item:hover img{transform:scale(1.035)}
+.title{margin-top:10px;font-size:1.1875rem;font-weight:700;line-height:1.3}
+.five li:first-child .title{font-size:1.5rem}
+.ask{display:flex;align-items:center;gap:7px;min-height:32px;font-weight:600;color:var(--leaf)}
+.dark .ask{color:#8ff0c4}
+.item:hover .ask{text-decoration:underline;text-underline-offset:4px}
+
+.how{display:grid;grid-template-columns:1fr 1.6fr;gap:32px clamp(32px,6vw,96px)}
+.how ol{margin:0;padding:0;list-style:none;counter-reset:n;display:grid;gap:22px}
+.how li{counter-increment:n;display:grid;grid-template-columns:2.6rem 1fr;font-size:1.25rem}
+.how li::before{content:counter(n);font-weight:800;font-size:2rem;line-height:1.05;color:var(--rani)}
+.contact{display:grid;grid-template-columns:1.2fr 1fr;gap:32px clamp(32px,6vw,96px);align-items:start}
+.contact h2+p{margin:12px 0 24px;font-size:1.1875rem;max-width:30em}
+dl{margin:0;display:grid;gap:18px;font-size:1.1875rem}
+dt{font-weight:500;opacity:.85}
+dd{margin:0;font-size:1.375rem;font-weight:700}
+dialog{width:min(560px,100%);max-width:none;max-height:100dvh;margin:auto;padding:0;border:0;border-radius:6px;background:var(--white);color:var(--plum)}
+dialog::backdrop{background:#3d1235b3}
+dialog form{display:grid;gap:16px;padding:22px}
+.picked{display:grid;grid-template-columns:92px 1fr auto;gap:14px;align-items:start}
+.picked img{width:92px;height:92px;border-radius:6px}
+.picked h2{font-size:1.5rem;margin-top:2px}
+.close{width:44px;height:44px;border:0;border-radius:50%;background:none;color:inherit;font:inherit;font-size:1.75rem;line-height:1;cursor:pointer}
+.close:hover{background:#3d123514}
+.two{display:grid;grid-template-columns:130px 1fr;gap:14px}
+dialog label{display:grid;gap:4px;font-weight:600}
+dialog input,dialog textarea{width:100%;min-height:48px;padding:10px 12px;border:2px solid #8d6f87;border-radius:6px;background:var(--white);color:inherit;font:inherit}
+dialog textarea{min-height:76px;resize:vertical}
+.draft{margin:0;padding:12px 14px;border-radius:6px;background:#DDF3E4;font:inherit;font-size:1rem;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+dialog .wa{border:0;font:inherit;font-weight:700;cursor:pointer;white-space:normal}
+footer{background:var(--rani);color:var(--white);padding:0 var(--pad) 36px;font-size:1rem}
+
+@media (max-width:820px){
+  header{flex-wrap:wrap;gap:0 12px;padding-block:6px 0}
+  header .btn{min-height:44px;padding:9px 14px 4px}
+  header .lang{margin-left:auto}
+  nav{order:3;flex:0 0 calc(100% + 2*var(--pad));margin:0 calc(-1*var(--pad));padding:0 calc(var(--pad) - 10px)}
+  html{scroll-padding-top:120px}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero-text{padding:12px var(--pad) 28px;gap:16px}
+  .hero-img{aspect-ratio:1}
+  .grid{grid-template-columns:1fr 1fr;gap:24px 14px}
+  .five li:first-child,.five.flip li:first-child{grid-column:1/-1;grid-row:auto}
+  .five li:first-child .pic{aspect-ratio:1}
+  .title{font-size:1.0625rem}
+  .how,.contact{grid-template-columns:1fr}
+}
+@media (max-width:420px){header .wa span{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pic img{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.200c0 1.300.9 2.500 1.100 2.700.1.2 1.800 2.800 4.400 3.900 1.600.7 2.300.8 3.100.6.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.1-.3-.2-.5-.3Z"/></symbol></svg>
+
+<header>
+  <a class="name" href="#top">Yarnish</a>
+  <nav aria-label="Categories" id="nav"></nav>
+  <button class="btn lang" id="lang" type="button"></button>
+  <a class="btn wa" data-wa aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="#wa"/></svg><span>WhatsApp</span></a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <svg class="word" id="word" viewBox="20 30 850 270" role="img" aria-label="Yarnish">
+        <path d="M42 105C40 165 50 200 88 200C125 200 137 160 137 105V232C137 292 62 300 56 258C52 226 120 220 172 178"/>
+        <path d="M262 122C240 92 172 96 172 152C172 212 244 212 262 152V105V165C262 200 288 208 316 178"/>
+        <path d="M326 105V200V150C332 116 360 98 392 112"/>
+        <path d="M424 105V200V150C430 92 504 88 504 145V168C504 200 526 206 548 184"/>
+        <path d="M558 105V168C558 200 580 206 600 186"/>
+        <path d="M553 62a6 6 0 1 1 0 .1"/>
+        <path d="M684 118C660 92 612 100 616 130C620 156 684 146 686 174C688 208 632 210 606 186"/>
+        <path d="M728 45V200V150C734 92 808 88 808 145V168C808 202 836 208 862 180"/>
+      </svg>
+      <h1 data-hi="धागे से बने फूल, बैग, पर्स, स्वेटर और लेस">Flowers, bags, purses, sweaters and lace, all made from yarn</h1>
+      <p data-hi="अलीराजपुर में, घर पर, हाथ से बना क्रोशेट। जो डिज़ाइन पसंद आए उस पर टैप करें और सीधे WhatsApp पर पूछें।">Crochet made by hand, at home in Alirajpur. Tap any design you like to ask about it on WhatsApp.</p>
+      <div class="actions">
+        <a class="btn light" href="#flowers" data-hi="डिज़ाइन देखें">See the designs</a>
+      </div>
+    </div>
+    <div class="hero-img"><img src="images/hero.webp" alt="Yellow, orange and green crochet flowers in a basket" fetchpriority="high"></div>
+  </section>
+
+  <div id="shop"></div>
+  <noscript><p class="stripe" style="--c:#fff">Turn on JavaScript in your browser to see the designs.</p></noscript>
+
+  <section class="stripe how" style="--c:#fff">
+    <h2 data-hi="ऑर्डर कैसे करें">How to order</h2>
+    <ol>
+      <li data-hi="ऊपर से अपनी पसंद का डिज़ाइन चुनें और उस पर टैप करें।">Choose a design you like above and tap it.</li>
+      <li data-hi="कितने चाहिए, अपना नाम और रंग या साइज़ जैसी कोई बात लिखें।">Fill in the quantity, your name and anything else, such as colour or size.</li>
+      <li data-hi="WhatsApp में पूरा संदेश लिखा हुआ खुलेगा। बस भेजें दबाएँ, कीमत और डिलीवरी की बात उसी चैट में होगी।">WhatsApp opens with the whole message written. Press send, and we will talk about price and delivery in the same chat.</li>
+    </ol>
+  </section>
+
+  <section class="stripe contact dark" id="contact" style="--c:var(--rani)">
+    <div>
+      <h2 data-hi="हमसे बात करें">Talk to us</h2>
+      <p data-hi="कोई डिज़ाइन यहाँ न दिखे या कुछ अलग बनवाना हो, तो उसकी फ़ोटो WhatsApp पर भेजकर पूछ लें।">Looking for a design that isn’t here, or want something different made? Send a photo on WhatsApp and ask.</p>
+      <a class="btn light" data-wa><svg class="icon" aria-hidden="true"><use href="#wa"/></svg><span data-hi="WhatsApp पर पूछें">Ask on WhatsApp</span></a>
+    </div>
+    <dl>
+      <div><dt data-hi="फ़ोन और WhatsApp">Phone and WhatsApp</dt><dd id="phone"></dd></div>
+      <div><dt data-hi="पता">Address</dt><dd data-hi="अलीराजपुर, मध्य प्रदेश">Alirajpur, Madhya Pradesh</dd></div>
+    </dl>
+  </section>
+</main>
+
+<dialog id="ask" aria-labelledby="ask-name">
+  <form>
+    <div class="picked">
+      <img id="ask-img" alt="">
+      <div><span id="ask-cat"></span><h2 id="ask-name"></h2></div>
+      <button class="close" type="button" id="ask-close" aria-label="Close">×</button>
+    </div>
+    <div class="two">
+      <label><span data-hi="कितने चाहिए">Quantity</span><input name="qty" type="number" inputmode="numeric" min="1" max="999" step="1" value="1" required></label>
+      <label><span data-hi="आपका नाम">Your name</span><input name="name" autocomplete="name" maxlength="60" required></label>
+    </div>
+    <label><span data-hi="आपका संदेश (ज़रूरी नहीं)">Your message (optional)</span><textarea name="note" rows="2" maxlength="500"></textarea></label>
+    <div><span data-hi="WhatsApp पर यह संदेश जाएगा">This is the message we will receive</span><pre class="draft" id="draft"></pre></div>
+    <button class="btn wa" type="submit"><svg class="icon" aria-hidden="true"><use href="#wa"/></svg><span id="ask-send"></span></button>
+  </form>
+</dialog>
+<footer data-hi="तस्वीरें अभी नमूने के लिए हैं और Unsplash से ली गई हैं।">Photos are samples for now and come from Unsplash.</footer>
+
+<script>
+/* ===== यहाँ बदलें ===== */
+// WhatsApp नंबर: 91 के साथ, बिना + या स्पेस के
+const WHATSAPP = "917869265287";
+
+// वेबसाइट का पता। बदलने के बाद make_share.py चलाएँ
+const SITE = "https://dudhiyawala52-cmd.github.io/yarnish";
+
+// हर प्रोडक्ट: [कोड, इंग्लिश नाम, हिंदी नाम, images फ़ोल्डर की फ़ोटो]
+const SHOP = [
+  {id:"flowers", name:"Flowers", hi:"फूल",
+   text:"Yarn flowers that never wilt. In a pot, in a basket or as a single stem.", textHi:"धागे के फूल, जो मुरझाते नहीं। गमले में, टोकरी में या अकेली डंडी।", color:"#FFD0E0", items:[
+    ["F1","Tulip and daisy pots","ट्यूलिप और डेज़ी के गमले","tulip-pots"],
+    ["F2","Sunflower","सूरजमुखी","sunflower"],
+    ["F3","Lavender stems","लैवेंडर की डंडियाँ","lavender"],
+    ["F4","Blue flower pot","नीले फूलों का गमला","blue-pot"],
+    ["F5","Rose basket","गुलाब की टोकरी","rose-basket"]]},
+  {id:"bouquets", name:"Bouquets", hi:"बुके",
+   text:"For birthdays, anniversaries or no reason at all.", textHi:"जन्मदिन, सालगिरह या किसी को यूँ ही देने के लिए।", color:"#FFC93C", items:[
+    ["B1","Soft pink bouquet","हल्के गुलाबी फूलों का बुके","pastel-bouquet"],
+    ["B2","Lily and rose bouquet","लिली और गुलाब का बुके","lily-bouquet"],
+    ["B3","Sunflower bouquet","सूरजमुखी का बुके","sunflower-bouquet"],
+    ["B4","Colourful tulip bunch","रंगीन ट्यूलिप का गुच्छा","tulip-bunch"]]},
+  {id:"bags", name:"Bags", hi:"बैग",
+   text:"Hand-crocheted bags for the market, college and days out.", textHi:"बाज़ार, कॉलेज और घूमने के लिए हाथ से बुने बैग।", color:"#BDE3F2", flip:true, items:[
+    ["G1","Two-tone handbag","दो रंग का हैंडबैग","two-tone-bag"],
+    ["G2","Net bag","जालीदार बैग","net-bag"],
+    ["G3","Pink star bag","गुलाबी स्टार बैग","star-bag"],
+    ["G4","Coral shoulder bag","कोरल शोल्डर बैग","coral-bag"],
+    ["G5","Rainbow bag","रंग-बिरंगा बैग","rainbow-bag"]]},
+  {id:"purses", name:"Purses and pouches", hi:"पर्स और पाउच",
+   text:"Small sizes for your phone, keys and money.", textHi:"फ़ोन, चाबी और पैसे रखने के लिए छोटे साइज़।", color:"#FFB59A", items:[
+    ["P1","Wooden button purse","लकड़ी के बटन वाला पर्स","button-purse"],
+    ["P2","Flower sling purse","फूलों वाला स्लिंग पर्स","flower-sling"],
+    ["P3","Drawstring pouch","डोरी वाला पाउच","drawstring-pouch"],
+    ["P4","Checked phone pouch","चेक फ़ोन पाउच","phone-pouch"]]},
+  {id:"sweaters", name:"Sweaters", hi:"स्वेटर",
+   text:"For adults and children. Tell us the size on WhatsApp.", textHi:"बड़ों और बच्चों के लिए। साइज़ WhatsApp पर बताएँ।", color:"#BFE6CC", items:[
+    ["S1","Flower cardigan","फूलों वाला कार्डिगन","granny-cardigan"],
+    ["S2","Leaf pattern sweater","पत्ती डिज़ाइन स्वेटर","leaf-sweater"],
+    ["S3","White sweater with little flowers","छोटे फूलों वाला सफ़ेद स्वेटर","flower-baby-knit"],
+    ["S4","Sleeveless sweater","बिना बाँह का स्वेटर","cable-vest"]]},
+  {id:"lace", name:"Lace", hi:"लेस",
+   text:"For dupattas, sarees, kurtis and home decor.", textHi:"दुपट्टे, साड़ी, कुर्ती और घर की सजावट के लिए।", color:"#3D1235", dark:true, items:[
+    ["L1","Round lace mat","गोल लेस मैट","doily"],
+    ["L2","White border lace","सफ़ेद बॉर्डर लेस","border-lace"],
+    ["L3","Lace strips","लेस की पट्टियाँ","lace-strips"],
+    ["L4","Frill lace","झालर लेस","frill-lace"],
+    ["L5","Rose lace with tassels","गुलाब और लटकन वाली लेस","rose-fringe"]]}
+];
+/* ===== यहाँ तक ===== */
+
+const wa = text => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
+const T = (tag, en, hi, attrs = "") => `<${tag} ${attrs} data-hi="${hi}">${en}</${tag}>`;
+
+document.getElementById("nav").innerHTML =
+  SHOP.map(c => T("a", c.name, c.hi, `href="#${c.id}"`)).join("") + T("a", "Contact", "संपर्क", `href="#contact"`);
+
+document.getElementById("shop").innerHTML = SHOP.map(c => `
+  <section class="stripe ${c.dark ? "dark" : ""}" id="${c.id}" style="--c:${c.color}">
+    ${T("h2", c.name, c.hi)}${T("p", c.text, c.textHi)}
+    <ul class="grid ${c.items.length === 5 ? "five" : "four"} ${c.flip ? "flip" : ""}">
+      ${c.items.map(([code, en, hi, img]) => `
+      <li id="${code}"><a class="item" target="_blank" rel="noopener">
+        <span class="pic"><img src="images/${img}.webp" alt="" loading="lazy" width="900" height="900"></span>
+        ${T("span", en, hi, 'class="title"')}
+        <span class="ask"><svg class="icon" aria-hidden="true"><use href="#wa"/></svg>${T("span", "Ask on WhatsApp", "WhatsApp पर पूछें")}</span>
+      </a></li>`).join("")}
+    </ul>
+  </section>`).join("");
+
+const niceNumber = `+${WHATSAPP.slice(0,2)} ${WHATSAPP.slice(2,7)} ${WHATSAPP.slice(7)}`;
+document.getElementById("phone").innerHTML = `<a href="tel:+${WHATSAPP}">${niceNumber}</a>`;
+
+// एक प्रोडक्ट की पूरी इंक्वायरी
+function enquiry(item, qty = 1, name = "", note = "") {
+  const hi = document.documentElement.lang === "hi", code = item.parentElement.id;
+  const row = (en, hin, value) => value ? `*${hi ? hin : en}:* ${value}` : null;
+  return [
+    hi ? "नमस्ते Yarnish, मुझे इस डिज़ाइन के बारे में पूछना है।" : "Hello Yarnish, I would like to enquire about this design.",
+    "",
+    row("Category", "कैटेगरी", item.closest("section").querySelector("h2").textContent),
+    row("Product", "प्रोडक्ट", `${item.querySelector(".title").textContent} (${code})`),
+    row("Quantity", "कितने चाहिए", qty),
+    row("Name", "नाम", name.trim()),
+    row("Message", "संदेश", note.trim()),
+    row("Link", "लिंक", `${SITE}/p/${code}.html`)
+  ].filter(line => line !== null).join("\n");
+}
+
+const askBox = document.getElementById("ask"), form = askBox.querySelector("form");
+let picked;
+const draft = () => enquiry(picked, form.qty.value, form.elements.name.value, form.note.value);
+const showDraft = () => document.getElementById("draft").textContent = draft().replaceAll("*", "");
+document.getElementById("shop").addEventListener("click", e => {
+  const item = e.target.closest(".item");
+  if (!item) return;
+  e.preventDefault();
+  picked = item;
+  form.qty.value = 1; form.note.value = "";
+  document.getElementById("ask-img").src = item.querySelector("img").src;
+  document.getElementById("ask-cat").textContent = item.closest("section").querySelector("h2").textContent;
+  document.getElementById("ask-name").textContent = item.querySelector(".title").textContent;
+  document.getElementById("ask-send").textContent = document.documentElement.lang === "hi" ? `${niceNumber} पर भेजें` : `Send to ${niceNumber}`;
+  showDraft();
+  askBox.showModal();
+});
+form.addEventListener("input", showDraft);
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  window.open(wa(draft()), "_blank", "noopener");
+  askBox.close();
+});
+document.getElementById("ask-close").onclick = () => askBox.close();
+askBox.addEventListener("click", e => { if (e.target === askBox) askBox.close(); });
+
+// भाषा: साइट हमेशा इंग्लिश में खुलती है, बटन से हिंदी होती है
+const langBtn = document.getElementById("lang");
+function setLang(lang) {
+  const hi = lang === "hi";
+  document.documentElement.lang = lang;
+  document.title = hi ? "Yarnish | अलीराजपुर का हाथ से बना क्रोशेट" : "Yarnish | Handmade crochet from Alirajpur";
+  document.querySelectorAll("[data-hi]").forEach(el => {
+    el.dataset.en ??= el.textContent;
+    el.textContent = el.dataset[lang];
+  });
+  langBtn.textContent = hi ? "English" : "हिंदी";
+  langBtn.lang = hi ? "en" : "hi";
+  document.querySelectorAll(".item").forEach(a => a.href = wa(enquiry(a)));
+  document.querySelectorAll("[data-wa]").forEach(a => {
+    a.href = wa((hi ? "नमस्ते Yarnish, मुझे आपके क्रोशेट के बारे में जानकारी चाहिए।" : "Hello Yarnish, I would like to know more about your crochet.") + `\n${SITE}`);
+    a.target = "_blank"; a.rel = "noopener";
+  });
+}
+langBtn.onclick = () => setLang(document.documentElement.lang === "hi" ? "en" : "hi");
+setLang("en");
+
+// प्रोडक्ट वाले लिंक (#F1) से आने पर सही जगह पहुँचाना
+if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+
+// नाम को चेन स्टिच में बुनना: हर टाँका V के आकार की दो लकीरें
+const word = document.getElementById("word");
+let i = 0, stitches = "";
+word.querySelectorAll("path").forEach(p => {
+  const len = p.getTotalLength();
+  for (let d = 0; d <= len; d += 11, i++) {
+    const a = p.getPointAtLength(Math.max(0, d - 1)), b = p.getPointAtLength(Math.min(len, d + 1));
+    const deg = Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI;
+    const at = `transform="translate(${(a.x+b.x)/2} ${(a.y+b.y)/2}) rotate(${deg})" style="--i:${i}"`;
+    stitches += `<line x1="-6" y1="-8" x2="6" y2="-2.500" ${at}/><line x1="-6" y1="8" x2="6" y2="2.500" ${at}/>`;
+  }
+});
+word.insertAdjacentHTML("beforeend", stitches);
+word.classList.add("stitched");
+</script>
+</body>
+</html>
